@@ -23,7 +23,7 @@
 	</nav>
 </header>
 	<h1>Siddhartha files</h1>
-<p id=index-note>Map of the files in /apply/siddhartha/, written by bin/apply-index on 2026-11-27. A table of contents, not a submission.</p>
+<p id=index-note>Map of the files in /apply/siddhartha/, written by bin/apply-index on 2026-11-29. A table of contents, not a submission.</p>
 <p id=up-links><a href="/apply/">Apply</a> · <a href="/apply/files.html">All files</a></p>
 <section id=readme>
 <p>README.md in this folder, shown here. It is the agent's notes on these files, not the author's writing; the site does not render it on its own.</p>
@@ -35,15 +35,21 @@
 <ul><li>File: <code>balcony-preview-480p.mp4</code>, 854x480 h264/aac, 610.12 s (10:10), 30,254,657 bytes, sha256 cf8b423de8875b7e00574123e3728b90bf9316a36138ed3c35019ff87d17e094.</li><li>Source: <code>/mnt/d/siddhartha-raw-2023/uci-edit/candidates/candidate-B_balcony_0727-1737_preview480p.mp4</code>, encoded from <code>candidate-B_balcony_0727-1737.mp4</code> (431,704,221 bytes, 1920x1080, a stream copy of <code>Video Edit/Total Abstraction Balcony.mp4</code> from 447 s for 610 s: <code>ffmpeg -ss 447 -i &lt;file&gt; -t 610 -c copy -movflags +faststart</code>), with <code>-vf scale=854:480 -c:v libx264 -preset medium -crf 30 -c:a aac -b:a 96k</code>. No grade was applied.</li><li>The full-resolution file stays on the drive; it is too large for GitHub Pages.</li></ul>
 <h2>Siddhartha draft 1, the two-angle cut, 480p preview (agent notes)</h2>
 <ul><li>File: <code>draft1-preview-480p.mp4</code>, 854x480 h264/aac, 607.66 s (10:08), 31,809,242 bytes, sha256 9ade62901540ce5c170259e37c1da16e7db551c0e836b15bcbe6763371a0030c.</li><li>Source: <code>/mnt/d/siddhartha-raw-2023/uci-edit/Siddhartha_TotalAbstraction_UCI_draft1_preview480p.mp4</code>, copied byte for byte (same sha256); it is the 480p preview of <code>Siddhartha_TotalAbstraction_UCI_draft1.mp4</code> (484,898,322 bytes, 1920x1080, 607.64 s, sha256 90e8414f10f07481ae2bb664767d22b35730cb706cb198dfe77eec14a08cb48f, ungraded apart from a simple level grade) in the same folder. The cut alternates the balcony wide shot, the close camera and, for the ending, the OBS view (16 shots; portfolio/siddhartha-2023/draft1-shots.md).</li><li>The full-resolution file stays on the drive; it is too large for GitHub Pages.</li><li>Recorded 2026-11-27 as option C beside the Balcony stretch (B), after Zach's question in chat: "why is Irvine a balcony video? shoudln't it be cut with both angles?" Not public until the session deploys it with --add.</li></ul>
+<h2>Siddhartha draft 2, the two-angle cut graded and denoised, 480p preview (agent notes)</h2>
+<ul><li>File: <code>draft2-preview-480p.mp4</code>, 854x480 h264/aac, 607.66 s (10:08), 30,996,834 bytes, sha256 71ebef09961fcb798565429d554d96258365050fb0c392331a72d2bf3565074c.</li><li>Source: <code>/mnt/d/siddhartha-raw-2023/uci-edit/Siddhartha_TotalAbstraction_UCI_draft2_preview480p.mp4</code>, copied byte for byte; the 480p preview (draft 1's preview settings) of <code>Siddhartha_TotalAbstraction_UCI_draft2.mp4</code> (483,451,171 bytes, 1920x1080, 607.64 s, sha256 c29d49a526ddfeba321a6b3b3fb894bb5374847b5b9da4313f0f48eb686db2be) in the same folder: draft 1's cut, the close-camera shots graded toward the balcony shots, the board audio high-passed and denoised. Every value and measurement: portfolio/siddhartha-2023/draft2.md.</li><li>Made 2026-11-29 on Zach's WhatsApp message of 2026-11-30 02:23Z, verbatim: "Draft 1 is better. Color contrast etc mismatch between the handheld shots and the balcony alone. Similar questions about audio mix: high noise floor. Need to increase the contrast and match in the handheld shots and clean up the audio." It is the video section 2 of the Irvine PDF links. Public once the session deploys it with --add.</li></ul>
+<h2>Draft 1 and draft 2 side by side, 20 s (agent notes)</h2>
+<ul><li>File: <code>draft2-compare-480p.mp4</code>, 1708x480 h264/aac, 20.02 s, 5,111,642 bytes, sha256 ac0feb4be0bb9a84f4dca4fc6482f41f34fb93c729959d9bbd39108c3e76222c.</li><li>Draft 1 on the left, draft 2 on the right, each 854x480, labelled; the sound is draft 2's. Output 346.8 to 366.8 s of both cuts, across the cut at 356.79 s from shot 11 (balcony wide shot, held tones) to shot 12 (close camera, Abstraction16): the balcony half is the same in both, the close-camera half shows the new grade. Made with <code>draft2-tools/compare.sh</code> on the drive.</li></ul>
 </section>
 <section id=files>
 <h2>Files</h2>
 <ul>
 <li><a href="/apply/siddhartha/uplight-preview-480p.mp4">Watch: Total Abstraction, 2023 performance, uplight edit, 480p preview (10:08)</a>: <code>uplight-preview-480p.mp4</code>, 32.8 MB, <span class=dur>10:08</span></li>
 <li><a href="/apply/siddhartha/total-abstraction-2023-excerpt.mp3">Listen: Total Abstraction, 2023 performance, excerpt (3:40)</a>: <code>total-abstraction-2023-excerpt.mp3</code>, 8.8 MB, <span class=dur>3:40</span></li>
-<li><a href="/apply/siddhartha/README.md">README.md</a>: <code>README.md</code>, 3.0 KB</li>
+<li><a href="/apply/siddhartha/README.md">README.md</a>: <code>README.md</code>, 4.7 KB</li>
 <li><a href="/apply/siddhartha/balcony-preview-480p.mp4">balcony-preview-480p.mp4</a>: <code>balcony-preview-480p.mp4</code>, 30.3 MB, <span class=dur>10:10</span></li>
 <li><a href="/apply/siddhartha/draft1-preview-480p.mp4">draft1-preview-480p.mp4</a>: <code>draft1-preview-480p.mp4</code>, 31.8 MB, <span class=dur>10:08</span></li>
+<li><a href="/apply/siddhartha/draft2-compare-480p.mp4">draft2-compare-480p.mp4</a>: <code>draft2-compare-480p.mp4</code>, 5.1 MB, <span class=dur>0:20</span></li>
+<li><a href="/apply/siddhartha/draft2-preview-480p.mp4">draft2-preview-480p.mp4</a>: <code>draft2-preview-480p.mp4</code>, 31.0 MB, <span class=dur>10:08</span></li>
 </ul>
 </section>
 <p id=up-links><a href="/apply/">Apply</a> · <a href="/apply/files.html">All files</a></p>
