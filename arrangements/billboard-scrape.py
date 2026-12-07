@@ -66,7 +66,7 @@ from dominate.tags import *
 # 								a(item[3], href=item[2])
 
 with document(title='Arrangements') as doc:
-	script(type='text/javascript', src='sort.js')
+	script(type='text/javascript', src='/sort.js')
 	h1('Arrangements')
 	with table():
 		with thead():
@@ -90,7 +90,7 @@ f = open("index.html", "w")
 f.write(doc.render())
 
 with document(title='Sousaphone') as doc:
-	script(type='text/javascript', src='sort.js')
+	script(type='text/javascript', src='/sort.js')
 	h1('Sousaphone')
 	with table():
 		with thead():
